@@ -33,27 +33,27 @@ Total: **60,112** lines of code across **446** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.0.0` (2026-11-26)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-28
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 7,735 · **Forks**: 274 · **Open issues**: 553 · **Contributors**: 81
+- **Stars**: 7,741 · **Forks**: 274 · **Open issues**: 553 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 151 · **Open PRs**: 0 · **Closed issues**: 553 · **Open issues**: 0 · **Commits**: 1441
+- **Releases**: 48 · **Merged PRs**: 151 · **Open PRs**: 0 · **Closed issues**: 553 · **Open issues**: 0 · **Commits**: 1442
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 6 | 0 | 11 | 0 | 0 |
-| last60d | 2026-09-29 | 3 | 21 | 0 | 26 | 0 | 0 |
-| 90d | 2026-08-30 | 3 | 28 | 0 | 38 | 0 | 0 |
-| last180d | 2026-06-01 | 5 | 34 | 0 | 76 | 0 | 0 |
-| 360d | 2025-12-03 | 6 | 42 | 0 | 152 | 0 | 0 |
-| last720d | 2024-12-08 | 8 | 47 | 0 | 215 | 0 | 541 |
+| 30d | 2026-10-30 | 1 | 6 | 0 | 11 | 0 | 171 |
+| last60d | 2026-09-30 | 3 | 21 | 0 | 26 | 0 | 242 |
+| 90d | 2026-08-31 | 3 | 28 | 0 | 38 | 0 | 262 |
+| last180d | 2026-06-02 | 5 | 34 | 0 | 76 | 0 | 379 |
+| 360d | 2025-12-04 | 6 | 42 | 0 | 152 | 0 | 507 |
+| last720d | 2024-12-09 | 8 | 47 | 0 | 213 | 0 | 542 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for himalaya lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:24:24Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:53:04Z._
