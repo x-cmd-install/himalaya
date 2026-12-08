@@ -206,6 +206,15 @@
     - michal@polanski.me
   licenses:
     - MIT
+- repo: wakemeops
+  subrepo: terminal
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.6.0
+  origversion: 0.6.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: alpine_3_21
   subrepo: community
   srcname: himalaya
@@ -441,6 +450,71 @@
   licenses:
     - MIT
 - repo: alpine_3_24
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-zsh-completion
+  visiblename: himalaya-zsh-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Zsh completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya
+  visiblename: himalaya
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: CLI email client
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-bash-completion
+  visiblename: himalaya-bash-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Bash completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-doc
+  visiblename: himalaya-doc
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: CLI email client (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-fish-completion
+  visiblename: himalaya-fish-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Fish completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
   subrepo: community
   srcname: himalaya
   binname: himalaya-zsh-completion
@@ -466,18 +540,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: pkgsrc_2026_2
-  srcname: mail/himalaya
-  binname: himalaya
-  visiblename: mail/himalaya
-  version: 1.2.0
-  origversion: null
-  status: outdated
-  summary: Command-line interface for email management
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - mail
 - repo: alpine_edge
   subrepo: community
   srcname: himalaya
@@ -569,9 +631,9 @@
 - repo: chocolatey
   binname: himalaya
   visiblename: Himalaya
-  version: 2.2.1
+  version: 3.0.0
   origversion: null
-  status: outdated
+  status: newest
   summary: CLI to manage emails
 - repo: crates_io
   srcname: himalaya
@@ -759,6 +821,18 @@
     - AGPL-3.0-only AND AGPL-3.0-or-later AND GPL-2.0-or-later AND MIT AND bzip2-1.0.6 AND MPL-2.0 AND CC-BY-3.0 AND BSD-4-Clause AND OpenSSL AND OFL-1.1
   categories:
     - Unspecified
+- repo: pkgsrc_2026_2
+  srcname: mail/himalaya
+  binname: himalaya
+  visiblename: mail/himalaya
+  version: 1.2.0
+  origversion: null
+  status: outdated
+  summary: Command-line interface for email management
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - mail
 - repo: pkgsrc_2026_3
   srcname: mail/himalaya
   binname: himalaya
@@ -838,15 +912,6 @@
   visiblename: himalaya
   version: 0.6.1
   origversion: 0.6.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.6.0
-  origversion: 0.6.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
