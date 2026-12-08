@@ -38,22 +38,22 @@ x install himalaya
 
 ## 流行度
 
-- **Star**: 7,787 · **Fork**: 279 · **开放 issue**: 555 · **贡献者**: 81
+- **Star**: 7,803 · **Fork**: 278 · **开放 issue**: 556 · **贡献者**: 81
 
 ## 累计统计
 
-- **发布数**: 48 · **已合并 PR**: 151 · **开放 PR**: 2 · **已关闭 issue**: 553 · **开放 issue**: 2 · **提交数**: 1442
+- **发布数**: 48 · **已合并 PR**: 151 · **开放 PR**: 2 · **已关闭 issue**: 553 · **开放 issue**: 3 · **提交数**: 1442
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 2 | 2 | 6 | 2 | 147 |
-| last60d | 2026-10-07 | 1 | 17 | 2 | 24 | 2 | 207 |
-| 90d | 2026-09-07 | 3 | 28 | 2 | 35 | 2 | 262 |
-| last180d | 2026-06-09 | 5 | 34 | 2 | 72 | 2 | 371 |
-| 360d | 2025-12-11 | 6 | 42 | 2 | 151 | 2 | 507 |
-| last720d | 2024-12-16 | 7 | 46 | 2 | 202 | 2 | 537 |
+| 30d | 2026-11-08 | 1 | 1 | 2 | 5 | 3 | 119 |
+| last60d | 2026-10-09 | 1 | 16 | 2 | 19 | 3 | 190 |
+| 90d | 2026-09-09 | 3 | 27 | 2 | 35 | 3 | 261 |
+| last180d | 2026-06-11 | 5 | 31 | 2 | 68 | 3 | 367 |
+| 360d | 2025-12-13 | 6 | 42 | 2 | 151 | 3 | 507 |
+| last720d | 2024-12-18 | 7 | 46 | 2 | 201 | 3 | 537 |
 
 ## Release 资产
 
@@ -69,6 +69,19 @@ x install himalaya
 | [himalaya.x86_64-windows.tgz](https://github.com/pimalaya/himalaya/releases/download/v3.0.0/himalaya.x86_64-windows.tgz) | 9.5 MiB | `native/win/x64` |
 | [himalaya.x86_64-windows.zip](https://github.com/pimalaya/himalaya/releases/download/v3.0.0/himalaya.x86_64-windows.zip) | 10.0 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/himalaya) 上共有 **78** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**64** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.2.1` | ⚠️ outdated |
+| Homebrew | `3.0.0` | ✅ latest |
+| Nix unstable | `2.2.1` | ⚠️ outdated |
+| Void | `1.1.0` | ⚠️ outdated |
+| Alpine edge | `1.2.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.2.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 himalaya 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `himalaya` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -78,4 +91,4 @@ himalaya 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:48:30Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:05:23Z._
