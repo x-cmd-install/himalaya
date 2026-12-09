@@ -38,7 +38,7 @@ x install himalaya
 
 ## 流行度
 
-- **Star**: 7,803 · **Fork**: 278 · **开放 issue**: 556 · **贡献者**: 81
+- **Star**: 7,814 · **Fork**: 279 · **开放 issue**: 556 · **贡献者**: 81
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install himalaya
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 1 | 2 | 5 | 3 | 119 |
-| last60d | 2026-10-09 | 1 | 16 | 2 | 19 | 3 | 190 |
-| 90d | 2026-09-09 | 3 | 27 | 2 | 35 | 3 | 261 |
-| last180d | 2026-06-11 | 5 | 31 | 2 | 68 | 3 | 367 |
-| 360d | 2025-12-13 | 6 | 42 | 2 | 151 | 3 | 507 |
-| last720d | 2024-12-18 | 7 | 46 | 2 | 201 | 3 | 537 |
+| 30d | 2026-11-09 | 1 | 0 | 2 | 5 | 3 | 119 |
+| last60d | 2026-10-10 | 1 | 16 | 2 | 18 | 3 | 190 |
+| 90d | 2026-09-10 | 3 | 27 | 2 | 35 | 3 | 261 |
+| last180d | 2026-06-12 | 5 | 31 | 2 | 68 | 3 | 367 |
+| 360d | 2025-12-14 | 6 | 42 | 2 | 151 | 3 | 507 |
+| last720d | 2024-12-19 | 7 | 46 | 2 | 201 | 3 | 537 |
 
 ## Release 资产
 
@@ -71,7 +71,7 @@ x install himalaya
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/himalaya) 上共有 **78** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**64** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/himalaya) 上共有 **78** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**63** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
@@ -80,7 +80,7 @@ x install himalaya
 | Nix unstable | `2.2.1` | ⚠️ outdated |
 | Void | `1.1.0` | ⚠️ outdated |
 | Alpine edge | `1.2.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.2.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.0.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -91,4 +91,4 @@ himalaya 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T11:05:23Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:49:45Z._
