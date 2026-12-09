@@ -1,3 +1,17 @@
+- repo: chocolatey
+  binname: himalaya
+  visiblename: Himalaya
+  version: 3.0.0
+  origversion: null
+  status: newest
+  summary: CLI to manage emails
+- repo: crates_io
+  srcname: himalaya
+  visiblename: himalaya
+  version: 3.0.0
+  origversion: null
+  status: newest
+  summary: CLI to manage emails
 - repo: alpine_3_18
   subrepo: community
   srcname: himalaya
@@ -206,15 +220,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: wakemeops
-  subrepo: terminal
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.6.0
-  origversion: 0.6.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: alpine_3_21
   subrepo: community
   srcname: himalaya
@@ -628,20 +633,6 @@
     - yrncollo@aur
   licenses:
     - MIT
-- repo: chocolatey
-  binname: himalaya
-  visiblename: Himalaya
-  version: 3.0.0
-  origversion: null
-  status: newest
-  summary: CLI to manage emails
-- repo: crates_io
-  srcname: himalaya
-  visiblename: himalaya
-  version: 3.0.0
-  origversion: null
-  status: newest
-  summary: CLI to manage emails
 - repo: homebrew
   srcname: himalaya
   visiblename: himalaya
@@ -813,9 +804,9 @@
     - himalaya-debuginfo
     - himalaya-debugsource
   visiblename: himalaya
-  version: 2.2.1
-  origversion: 2.2.1-1.1
-  status: outdated
+  version: 3.0.0
+  origversion: 3.0.0-1.1
+  status: newest
   summary: Command-line interface for email management
   licenses:
     - AGPL-3.0-only AND AGPL-3.0-or-later AND GPL-2.0-or-later AND MIT AND bzip2-1.0.6 AND MPL-2.0 AND CC-BY-3.0 AND BSD-4-Clause AND OpenSSL AND OFL-1.1
@@ -912,6 +903,15 @@
   visiblename: himalaya
   version: 0.6.1
   origversion: 0.6.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.6.0
+  origversion: 0.6.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
