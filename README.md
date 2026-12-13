@@ -38,22 +38,22 @@ Total: **60,112** lines of code across **446** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,838 · **Forks**: 280 · **Open issues**: 557 · **Contributors**: 81
+- **Stars**: 7,842 · **Forks**: 280 · **Open issues**: 559 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 151 · **Open PRs**: 2 · **Closed issues**: 553 · **Open issues**: 4 · **Commits**: 1442
+- **Releases**: 48 · **Merged PRs**: 151 · **Open PRs**: 2 · **Closed issues**: 553 · **Open issues**: 6 · **Commits**: 1442
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 0 | 2 | 3 | 4 | 119 |
-| last60d | 2026-10-13 | 1 | 11 | 2 | 15 | 4 | 190 |
-| 90d | 2026-09-13 | 3 | 27 | 2 | 34 | 4 | 261 |
-| last180d | 2026-06-15 | 5 | 31 | 2 | 68 | 4 | 367 |
-| 360d | 2025-12-17 | 6 | 42 | 2 | 151 | 4 | 507 |
-| last720d | 2024-12-22 | 7 | 46 | 2 | 199 | 4 | 536 |
+| 30d | 2026-11-13 | 1 | 0 | 2 | 3 | 6 | 47 |
+| last60d | 2026-10-14 | 1 | 9 | 2 | 15 | 6 | 173 |
+| 90d | 2026-09-14 | 3 | 27 | 2 | 34 | 6 | 261 |
+| last180d | 2026-06-16 | 5 | 31 | 2 | 68 | 6 | 365 |
+| 360d | 2025-12-18 | 6 | 42 | 2 | 151 | 6 | 507 |
+| last720d | 2024-12-23 | 7 | 46 | 2 | 199 | 6 | 536 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for himalaya lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:54:26Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:48:19Z._
