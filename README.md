@@ -38,7 +38,7 @@ Total: **60,112** lines of code across **446** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,878 · **Forks**: 282 · **Open issues**: 559 · **Contributors**: 81
+- **Stars**: 7,886 · **Forks**: 282 · **Open issues**: 559 · **Contributors**: 81
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **60,112** lines of code across **446** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 0 | 3 | 1 | 6 | 47 |
-| last60d | 2026-10-19 | 1 | 6 | 3 | 14 | 6 | 173 |
-| 90d | 2026-09-19 | 3 | 24 | 3 | 28 | 6 | 261 |
-| last180d | 2026-06-21 | 5 | 30 | 3 | 67 | 6 | 365 |
-| 360d | 2025-12-23 | 6 | 42 | 3 | 150 | 6 | 507 |
-| last720d | 2024-12-28 | 7 | 46 | 3 | 199 | 6 | 536 |
+| 30d | 2026-11-19 | 1 | 0 | 3 | 1 | 6 | 47 |
+| last60d | 2026-10-20 | 1 | 6 | 3 | 12 | 6 | 173 |
+| 90d | 2026-09-20 | 3 | 24 | 3 | 28 | 6 | 261 |
+| last180d | 2026-06-22 | 5 | 30 | 3 | 67 | 6 | 365 |
+| 360d | 2025-12-24 | 6 | 42 | 3 | 150 | 6 | 507 |
+| last720d | 2024-12-29 | 7 | 46 | 3 | 199 | 6 | 536 |
 
 ## Release assets
 
@@ -69,19 +69,6 @@ Total: **60,112** lines of code across **446** files in the top 5 languages.
 | [himalaya.x86_64-windows.tgz](https://github.com/pimalaya/himalaya/releases/download/v3.0.0/himalaya.x86_64-windows.tgz) | 9.5 MiB | `native/win/x64` |
 | [himalaya.x86_64-windows.zip](https://github.com/pimalaya/himalaya/releases/download/v3.0.0/himalaya.x86_64-windows.zip) | 10.0 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **78** distros on [repology.org](https://repology.org/project/himalaya). **7** are ✅ on the latest upstream release, **63** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.2.1` | ⚠️ outdated |
-| Homebrew | `3.0.0` | ✅ latest |
-| Nix unstable | `2.2.1` | ⚠️ outdated |
-| Void | `1.1.0` | ⚠️ outdated |
-| Alpine edge | `1.2.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.0.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for himalaya lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `himalaya` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +78,4 @@ Install metadata for himalaya lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:32:35Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:24:22Z._
