@@ -1,3 +1,80 @@
+- repo: wakemeops
+  subrepo: terminal
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.6.1
+  origversion: 0.6.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.6.0
+  origversion: 0.6.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: vaur
+  srcname: himalaya-git
+  binname: himalaya-git
+  visiblename: himalaya-git
+  version: 2.1.0
+  origversion: 2.1.0-1
+  status: rolling
+  summary: CLI to manage emails, written in Rust
+  maintainers:
+    - yrncollo@aur
+  licenses:
+    - MIT
+- repo: wakemeops
+  subrepo: terminal
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.5.10
+  origversion: 0.5.10-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: himalaya
+  binname: himalaya
+  visiblename: himalaya
+  version: 1.1.0
+  origversion: 1.1.0_1
+  status: outdated
+  summary: CLI email client
+  maintainers:
+    - me@kkga.me
+  licenses:
+    - MIT
+- repo: wakemeops
+  subrepo: terminal
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.7.3
+  origversion: 0.7.3-1~ops2deb
+  status: outdated
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.7.1
+  origversion: 0.7.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: chocolatey
+  binname: himalaya
+  visiblename: Himalaya
+  version: 3.0.0
+  origversion: null
+  status: newest
+  summary: CLI to manage emails
 - repo: alpine_3_18
   subrepo: community
   srcname: himalaya
@@ -33,6 +110,546 @@
   origversion: 0.7.3-r1
   status: outdated
   summary: CLI email client (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-fish-completion
+  visiblename: himalaya-fish-completion
+  version: 0.7.3
+  origversion: 0.7.3-r1
+  status: outdated
+  summary: Fish completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-zsh-completion
+  visiblename: himalaya-zsh-completion
+  version: 0.7.3
+  origversion: 0.7.3-r1
+  status: outdated
+  summary: Zsh completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: CLI email client
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-bash-completion
+  visiblename: himalaya-bash-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Bash completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: crates_io
+  srcname: himalaya
+  visiblename: himalaya
+  version: 3.0.0
+  origversion: null
+  status: newest
+  summary: CLI to manage emails
+- repo: alpine_3_19
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-doc
+  visiblename: himalaya-doc
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: CLI email client (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-fish-completion
+  visiblename: himalaya-fish-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Fish completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-zsh-completion
+  visiblename: himalaya-zsh-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Zsh completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: CLI email client
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-bash-completion
+  visiblename: himalaya-bash-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Bash completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-doc
+  visiblename: himalaya-doc
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: CLI email client (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-fish-completion
+  visiblename: himalaya-fish-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Fish completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-zsh-completion
+  visiblename: himalaya-zsh-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Zsh completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: CLI email client
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-bash-completion
+  visiblename: himalaya-bash-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Bash completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-doc
+  visiblename: himalaya-doc
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: CLI email client (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-fish-completion
+  visiblename: himalaya-fish-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Fish completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-zsh-completion
+  visiblename: himalaya-zsh-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Zsh completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: CLI email client
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-bash-completion
+  visiblename: himalaya-bash-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Bash completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-doc
+  visiblename: himalaya-doc
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: CLI email client (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-fish-completion
+  visiblename: himalaya-fish-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Fish completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-zsh-completion
+  visiblename: himalaya-zsh-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: outdated
+  summary: Zsh completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya
+  visiblename: himalaya
+  version: 1.1.0
+  origversion: 1.1.0-r0
+  status: outdated
+  summary: CLI email client
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-bash-completion
+  visiblename: himalaya-bash-completion
+  version: 1.1.0
+  origversion: 1.1.0-r0
+  status: outdated
+  summary: Bash completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-doc
+  visiblename: himalaya-doc
+  version: 1.1.0
+  origversion: 1.1.0-r0
+  status: outdated
+  summary: CLI email client (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-fish-completion
+  visiblename: himalaya-fish-completion
+  version: 1.1.0
+  origversion: 1.1.0-r0
+  status: outdated
+  summary: Fish completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-zsh-completion
+  visiblename: himalaya-zsh-completion
+  version: 1.1.0
+  origversion: 1.1.0-r0
+  status: outdated
+  summary: Zsh completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya
+  visiblename: himalaya
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: CLI email client
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-bash-completion
+  visiblename: himalaya-bash-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Bash completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-doc
+  visiblename: himalaya-doc
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: CLI email client (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-fish-completion
+  visiblename: himalaya-fish-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Fish completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-zsh-completion
+  visiblename: himalaya-zsh-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Zsh completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya
+  visiblename: himalaya
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: CLI email client
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-bash-completion
+  visiblename: himalaya-bash-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Bash completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-doc
+  visiblename: himalaya-doc
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: CLI email client (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-fish-completion
+  visiblename: himalaya-fish-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Fish completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-zsh-completion
+  visiblename: himalaya-zsh-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Zsh completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya
+  visiblename: himalaya
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: CLI email client
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-bash-completion
+  visiblename: himalaya-bash-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Bash completions for himalaya
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-doc
+  visiblename: himalaya-doc
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: CLI email client (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: himalaya
+  binname: himalaya-fish-completion
+  visiblename: himalaya-fish-completion
+  version: 1.2.0
+  origversion: 1.2.0-r1
+  status: outdated
+  summary: Fish completions for himalaya
   maintainers:
     - michal@polanski.me
   licenses:
@@ -46,539 +663,6 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: alpine_3_18
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-fish-completion
-  visiblename: himalaya-fish-completion
-  version: 0.7.3
-  origversion: 0.7.3-r1
-  status: outdated
-  summary: Fish completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-zsh-completion
-  visiblename: himalaya-zsh-completion
-  version: 0.7.3
-  origversion: 0.7.3-r1
-  status: outdated
-  summary: Zsh completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: CLI email client
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-bash-completion
-  visiblename: himalaya-bash-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Bash completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-doc
-  visiblename: himalaya-doc
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: CLI email client (documentation)
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-fish-completion
-  visiblename: himalaya-fish-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Fish completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-zsh-completion
-  visiblename: himalaya-zsh-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Zsh completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: CLI email client
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-bash-completion
-  visiblename: himalaya-bash-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Bash completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-doc
-  visiblename: himalaya-doc
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: CLI email client (documentation)
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-fish-completion
-  visiblename: himalaya-fish-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Fish completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-zsh-completion
-  visiblename: himalaya-zsh-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Zsh completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: CLI email client
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-bash-completion
-  visiblename: himalaya-bash-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Bash completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-doc
-  visiblename: himalaya-doc
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: CLI email client (documentation)
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-fish-completion
-  visiblename: himalaya-fish-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Fish completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-zsh-completion
-  visiblename: himalaya-zsh-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Zsh completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: CLI email client
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-bash-completion
-  visiblename: himalaya-bash-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Bash completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-doc
-  visiblename: himalaya-doc
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: CLI email client (documentation)
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-fish-completion
-  visiblename: himalaya-fish-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Fish completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-zsh-completion
-  visiblename: himalaya-zsh-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: outdated
-  summary: Zsh completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya
-  visiblename: himalaya
-  version: 1.1.0
-  origversion: 1.1.0-r0
-  status: outdated
-  summary: CLI email client
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-bash-completion
-  visiblename: himalaya-bash-completion
-  version: 1.1.0
-  origversion: 1.1.0-r0
-  status: outdated
-  summary: Bash completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-doc
-  visiblename: himalaya-doc
-  version: 1.1.0
-  origversion: 1.1.0-r0
-  status: outdated
-  summary: CLI email client (documentation)
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-fish-completion
-  visiblename: himalaya-fish-completion
-  version: 1.1.0
-  origversion: 1.1.0-r0
-  status: outdated
-  summary: Fish completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-zsh-completion
-  visiblename: himalaya-zsh-completion
-  version: 1.1.0
-  origversion: 1.1.0-r0
-  status: outdated
-  summary: Zsh completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya
-  visiblename: himalaya
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: CLI email client
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-bash-completion
-  visiblename: himalaya-bash-completion
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: Bash completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-doc
-  visiblename: himalaya-doc
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: CLI email client (documentation)
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-fish-completion
-  visiblename: himalaya-fish-completion
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: Fish completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-zsh-completion
-  visiblename: himalaya-zsh-completion
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: Zsh completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya
-  visiblename: himalaya
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: CLI email client
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-bash-completion
-  visiblename: himalaya-bash-completion
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: Bash completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-doc
-  visiblename: himalaya-doc
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: CLI email client (documentation)
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-fish-completion
-  visiblename: himalaya-fish-completion
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: Fish completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-zsh-completion
-  visiblename: himalaya-zsh-completion
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: Zsh completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya
-  visiblename: himalaya
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: CLI email client
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-bash-completion
-  visiblename: himalaya-bash-completion
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: Bash completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-doc
-  visiblename: himalaya-doc
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: CLI email client (documentation)
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: himalaya
-  binname: himalaya-fish-completion
-  visiblename: himalaya-fish-completion
-  version: 1.2.0
-  origversion: 1.2.0-r1
-  status: outdated
-  summary: Fish completions for himalaya
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: himalaya
@@ -628,20 +712,6 @@
     - yrncollo@aur
   licenses:
     - MIT
-- repo: chocolatey
-  binname: himalaya
-  visiblename: Himalaya
-  version: 3.0.0
-  origversion: null
-  status: newest
-  summary: CLI to manage emails
-- repo: crates_io
-  srcname: himalaya
-  visiblename: himalaya
-  version: 3.0.0
-  origversion: null
-  status: newest
-  summary: CLI to manage emails
 - repo: homebrew
   srcname: himalaya
   visiblename: himalaya
@@ -805,6 +875,15 @@
     - MIT
   categories:
     - Productivity/Networking/Email/Clients
+- repo: wakemeops
+  subrepo: terminal
+  binname: himalaya
+  visiblename: himalaya
+  version: 0.5.8
+  origversion: 0.5.8-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: himalaya
@@ -866,79 +945,12 @@
   status: newest
   licenses:
     - BSD-3-Clause
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: himalaya
-  binname: himalaya
-  visiblename: himalaya
-  version: 1.1.0
-  origversion: 1.1.0_1
-  status: outdated
-  summary: CLI email client
-  maintainers:
-    - me@kkga.me
-  licenses:
-    - MIT
-- repo: wakemeops
-  subrepo: terminal
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.7.3
-  origversion: 0.7.3-1~ops2deb
-  status: outdated
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.7.1
-  origversion: 0.7.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.6.1
-  origversion: 0.6.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.6.0
-  origversion: 0.6.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.5.10
-  origversion: 0.5.10-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: wakemeops
   subrepo: terminal
   binname: himalaya
   visiblename: himalaya
   version: 0.5.9
   origversion: 0.5.9-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: himalaya
-  visiblename: himalaya
-  version: 0.5.8
-  origversion: 0.5.8-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
